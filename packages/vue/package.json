@@ -43,6 +43,7 @@
     "**/*.css"
   ],
   "scripts": {
+    "build": "node init && vite build"
   },
   "peerDependencies": {
     "vue": ">=3.3"
